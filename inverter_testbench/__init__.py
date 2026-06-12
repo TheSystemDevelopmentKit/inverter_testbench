@@ -17,9 +17,9 @@ import sys
 if not (os.path.abspath("../../thesdk") in sys.path):
     sys.path.append(os.path.abspath("../../thesdk"))
 
-from thesdk import thesdk, Bundle
+from thesdk import *
 
-from inverter import inverter
+from inverter import *
 from inverter.controller import controller as inverter_controller
 from inverter.signal_source import signal_source
 from inverter.signal_plotter import signal_plotter
